@@ -121,9 +121,9 @@ function frame(now) {
 
   const controls = {
     up: input.up, down: input.down, left: input.left, right: input.right,
-    scan: input.scan, dock: input.dock,
+    scan: input.scan || input.scanButton, dock: input.dock || input.dockButton,
     mouseX: input.worldX, mouseY: input.worldY,
-    click: input.clicked && world.phase === 'playing' && !input.minimapClick && !(world.ui && (world.ui.scanBtn || world.ui.dockBtn)),
+    click: input.clicked && world.phase === 'playing' && !input.minimapClick,
   };
   // A click on a button must not also set an autopilot course.
   if (input.clicked && world.ui) {

@@ -83,7 +83,7 @@ const SHOTS = {
     world.ship.thrusting = false;
     world.scanning = 'xenobloom';
     site.scanProgress = 0.72;
-    world.camera = { x: site.x - 100, y: site.y, zoom: 1.0 };
+    world.camera = { x: site.x - 220, y: site.y, zoom: 1.0 };
     setCargo(world, 44, 34, 0, 650);
     surveySites(world, ['tideglass', 'ember', 'rusthollow', 'gale']);
     seedLog(world, [
@@ -107,7 +107,7 @@ const SHOTS = {
     world.ship.angle = -1.2;
     world.ship.thrusting = false;
     world.camera = { x: 1200, y: 800, zoom: 0.46 };
-    setCargo(world, 44, 34, 16, 1050);
+    setCargo(world, 44, 34, 16, 1100);
     surveySites(world, ['tideglass', 'ember', 'rusthollow', 'gale', 'xenobloom', 'kestrel']);
     seedLog(world, [
       'Launch from Helios Station. Survey all 6 sites.',

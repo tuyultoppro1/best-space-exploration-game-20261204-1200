@@ -1,7 +1,8 @@
 // Starfall Survey — all canvas drawing: the starfield, Velora and its six
 // sites, the survey ship, the HUD (resources, fuel, discovery log, minimap),
 // the on-canvas SCAN / DOCK buttons, and the title / victory / stranded
-// overlays. Nothing here touches state except reading it.
+// overlays. Nothing here touches state except reading it and recording the
+// on-canvas button rects in world.ui.
 import {
   CANVAS_WIDTH, CANVAS_HEIGHT, WORLD_WIDTH, WORLD_HEIGHT,
   STAR, HOME, SHIP, RESOURCES, QUOTAS, MISSION_NAME, MISSION_BRIEF,
